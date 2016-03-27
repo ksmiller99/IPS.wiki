@@ -1,5 +1,5 @@
 # Welcome to the IPS wiki!
 
-![User Case](https://github.com/ksmiller99/IPS/blob/master/images/usercase.JPG)
+# Introduction
 
-![UML Design](https://github.com/ksmiller99/IPS/blob/master/images/uml.png)
+Our team, known as Team High Five, consists of the members: Andrew DeStefano, Dj'Erjy Dolce, Victoria Johnson, Kevin Miller, and Cuicui Ruan. Our proposed meeting times are: Wednesdays at 8:30 PM.
