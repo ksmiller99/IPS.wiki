@@ -4,4 +4,4 @@
 
 Our team, known as Team High Five, consists of the members: Andrew DeStefano, Victoria Johnson, Kevin Miller, and Cuicui Ruan. Our proposed meeting times are: Wednesdays at 8:30 PM.
 
-* [Requirement](https://github.com/ksmiller99/IPS/wiki/Requirements)
+* [Requirements](https://github.com/ksmiller99/IPS/wiki/Requirements)
