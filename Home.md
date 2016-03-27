@@ -1,4 +1,4 @@
-# Welcome to the IPS wiki!
+# Welcome to the IPS (Image Processing System) wiki!
 
 ## Introduction
 
