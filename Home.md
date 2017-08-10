@@ -10,5 +10,5 @@ Our team, known as Team High Five, consists of the members: Andrew DeStefano, Vi
 * Cuicui Ruan - Introduction/User Interaction/Blending/General Consultation
 
 ## LINKS
-* [Description](https://github.com/ksmiller99/IPS/wiki/Requirements)
+* [Description](https://github.com/ksmiller99/IPS/wiki/Description)
 * [Design](https://github.com/ksmiller99/IPS/wiki/Design)
