@@ -12,3 +12,7 @@ Our team, known as Team High Five, consists of the members: Andrew DeStefano, Vi
 ## LINKS
 * [Description](https://github.com/ksmiller99/IPS/wiki/Description)
 * [Design](https://github.com/ksmiller99/IPS/wiki/Design)
+
+## Demo
+
+![](https://github.com/CICIRUAN/PhotoWiki/blob/master/ips.gif)
