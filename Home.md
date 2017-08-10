@@ -15,4 +15,5 @@ Our team, known as Team High Five, consists of the members: Andrew DeStefano, Vi
 
 ## Demo
 
+(Due to record software. The mouse position is a little bit off.)
 ![](https://github.com/CICIRUAN/PhotoWiki/blob/master/ips.gif)
